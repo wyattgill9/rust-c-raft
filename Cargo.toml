@@ -1,0 +1,13 @@
+[package]
+name = "rust-test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+c_ffi = { version = "0.1.0", path = "crates/c_ffi" }
+rand = "0.8.0"
+
+[workspace]
+members = [
+    "crates/c_ffi"
+]
